@@ -1,9 +1,9 @@
-SchemeEditor
+Microblocks
 =================
 
 Sublime Color Scheme Editor for Sublime Text
 
-## Supported Platforms
+# Microblocks
 
 Windows
 
@@ -58,37 +58,37 @@ All commands are available via the command palette.  Here are the included comma
     // Open the current theme in the editor
     // (copy to separate location first and set to current theme)
     {
-        "caption": "SchemeEditor: Edit Scheme (file picker)",
+        "caption": "Microblocks: Edit Scheme (file picker)",
         "command": "scheme_editor",
         "args": { "live_edit": false }
     },
     // Creates a new theme in the editor
     // (copy to separate location first and set to current theme)
     {
-        "caption": "SchemeEditor: Create New Scheme",
+        "caption": "Microblocks: Create New Scheme",
         "command": "scheme_editor",
         "args": { "action": "new", "live_edit": false }
     },
     // Open the current theme in the editor
     // (copy to separate location first and set to current theme)
     {
-        "caption": "SchemeEditor: Edit Current Scheme",
+        "caption": "Microblocks: Edit Current Scheme",
         "command": "scheme_editor",
         "args": { "action": "current" }
     },
     // Search plugins for themes and choose one to edit
     {
-        "caption": "SchemeEditor: Edit installed scheme",
+        "caption": "Microblocks: Edit installed scheme",
         "command": "scheme_editor_get_scheme"
     },
     // Open log file in Sublime Text
     {
-        "caption": "SchemeEditor: Get Editor Log",
+        "caption": "Microblocks: Get Editor Log",
         "command": "scheme_editor_log"
     },
     // Clear Temp Folder
     {
-        "caption": "SchemeEditor: Clear Temp Folder",
+        "caption": "Microblocks: Clear Temp Folder",
         "command": "scheme_clear_temp"
     }
 ```
@@ -102,7 +102,7 @@ ScopeHunter is a plugin I wrote that you can configure to put the scope of what 
 The SublimeText3 documentation has a page on scope naming: http://www.sublimetext.com/docs/3/scope_naming.html.
 
 ## License
-SchemeEditor plugin is released under the MIT license.
+Microblocks plugin is released under the MIT license.
 
 Copyright (c) 2013 - 2017 Isaac Muse <isaacmuse@gmail.com>
 
