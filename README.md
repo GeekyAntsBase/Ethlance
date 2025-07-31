@@ -3,7 +3,7 @@ Microblocks
 
 Sublime Color Scheme Editor for Sublime Text
 
-# Stanford
+# Ethlance
 
 Windows
 
